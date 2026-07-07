@@ -1,0 +1,42 @@
+{
+  "identifier" : "streakless",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_askToBuyEnabled" : false
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21000004",
+      "localizations" : [],
+      "name" : "Streakless Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "streakless_pro_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Full heatmap history and streak stats",
+              "displayName" : "Streakless Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "streakless_pro_monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Streakless Pro Monthly",
+          "subscriptionGroupID" : "21000004",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
